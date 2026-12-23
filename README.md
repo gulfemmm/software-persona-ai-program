@@ -50,7 +50,9 @@ software-persona-ai-program/
 │   └── churnai_content_strategy_report_tr.pdf
 └── README.md
 ```
-
+## Brand Identity & Product Demo
+- 🎬 **26.5s Promo Video & Presentation:** [Watch on Canva](https://canva.link/3rn85x2rer57j37)
+- 📄 **Brand Strategy & AI Content Case Study:** [View ContentFlow Deliverables](https://github.com/gulfemmm/software-persona-ai-program/tree/main/02-churnai-content-strategy)
 ---
 
 ## Contact
