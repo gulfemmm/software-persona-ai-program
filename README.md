@@ -12,12 +12,15 @@ The program covers applied **Python, Web Development, AI Content Creation, Machi
 | :--- | :--- |
 | **Program** | AI Professional Development Program (40-Hour Training & Mentorship) |
 | **Issuer** | Software Persona / TNC Group (32nd Term) |
+| **Program Dates** | November 9 – December 14, 2026 (`09.11.2026 – 14.12.2026`) |
 | **Completion Date** | December 2026 |
 | **Accreditation** | CPD Accredited (Provider ID: `23220`) |
 | **Standard** | ISO 29993:2017 |
 | **Certificate PDF** | [View Certificate](./certificates/Fatma_G%C3%BClfem_Uslu-Sertifika.pdf) |
+| **Reference Letter PDF** | [View Reference Letter (TR / EN)](./certificates/Fatma_Gulfem_Uslu_Referans_Software_Persona.pdf) |
+| **Verification Contact** | TNC Group Mesleki Gelişim & Eğitim Merkezi · [iremakici@tncgroup.info](mailto:iremakici@tncgroup.info) · `+90 850 242 80 26` |
 
-> **Verification Note:** Because this certificate does not include an individual tracking code, it is verified through the official certificate PDF above together with the submitted project deliverables and source repositories indexed below.
+> **Verification Note:** Because the certificate does not include an individual tracking code, it is verified through the official certificate PDF and the **program reference letter** above (Turkish full text with an English closing statement issued by Software Persona / TNC Group), together with the submitted project deliverables and source repositories indexed below.
 
 ---
 
@@ -41,7 +44,8 @@ Two projects that are standalone software/ML applications live in their own repo
 ```text
 software-persona-ai-program/
 ├── certificates/
-│   └── Fatma_Gülfem_Uslu-Sertifika.pdf
+│   ├── Fatma_Gülfem_Uslu-Sertifika.pdf
+│   └── Fatma_Gulfem_Uslu_Referans_Software_Persona.pdf
 ├── 01-dynamic-pricing-regression/
 │   ├── dynamic_pricing_report_tr.pdf
 │   ├── E-Ticaret Dinamik FiyatlandırmaTalepTahmin.ipynb
@@ -50,9 +54,12 @@ software-persona-ai-program/
 │   └── churnai_content_strategy_report_tr.pdf
 └── README.md
 ```
+
 ## Brand Identity & Product Demo
+
 - 🎬 **26.5s Promo Video & Presentation:** [Watch on Canva](https://canva.link/3rn85x2rer57j37)
 - 📄 **Brand Strategy & AI Content Case Study:** [View ContentFlow Deliverables](https://github.com/gulfemmm/software-persona-ai-program/tree/main/02-churnai-content-strategy)
+
 ---
 
 ## Contact
